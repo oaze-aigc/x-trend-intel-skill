@@ -1,0 +1,6 @@
+name: "x_trend_intel"
+title: "X Trend Intel"
+description: "触发词「帮我搜 X」。只读搜索 X 实时讨论：挖热门推文、追踪对标账号、聚类评论区需求，整理成选题情报。"
+category: "Work and knowledge"
+include_in_prompt: true
+version: "0.1.0"
